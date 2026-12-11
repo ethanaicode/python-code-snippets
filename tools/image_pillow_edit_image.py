@@ -107,4 +107,4 @@ output_image = "./data/image_cropped.jpg"
 # watermark_image = "./data/image_watermark.png"
 
 # 当前需求：裁掉左右黑边，每边约 40px
-crop_left_right_black_borders(input_image, output_image, border_width=140)
+crop_left_right_black_borders(input_image, output_image, border_width=170)
